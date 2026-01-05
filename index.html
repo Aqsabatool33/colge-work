@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form class="box" onsubmit="handleRegister(event)">
+  <h1>Create Account</h1>
+
+  <input type="text" id="firstName" placeholder="First Name">
+  <input type="text" id="lastName" placeholder="Last Name">
+  <input type="email" id="regEmail" placeholder="Email">
+
+  <div class="passBox">
+    <input type="password" id="regPass" placeholder="Password">
+    <span onclick="showHide('regPass', this)">👁</span>
+  </div>
+
+  <div class="passBox">
+    <input type="password" id="regConfirm" placeholder="Confirm Password">
+    <span onclick="showHide('regConfirm', this)">👁</span>
+  </div>
+
+  <input type="date" id="dob">
+
+  <button>Create</button>
+
+  <p>Already registered?
+    <a href="login.html">Login</a>
+  </p>
+</form>
+
+<script src="app.js"></script>
+</body>
+</html>
